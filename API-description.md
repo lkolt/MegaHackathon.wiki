@@ -28,6 +28,6 @@ return array of controllers by **$user_id**
 return user's login by **$user_id**
 ```
 {
-    login:
+    login: [string]
 }
 ```
