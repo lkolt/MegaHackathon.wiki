@@ -1,4 +1,4 @@
-1. # getControllers/:**$user_id**
+1. ### getControllers/:**$user_id**
 return array of controllers by **$user_id**
 ```
 [{
