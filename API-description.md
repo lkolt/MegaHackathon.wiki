@@ -3,7 +3,7 @@ return array of controllers by **$user_id**
 ```
 [{
     mac: [string],
-    desctipiton: [string],
+    description: [string],
     probability: [int],
     color: [green|yellow|red],
     ports: [{
