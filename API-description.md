@@ -12,7 +12,8 @@ return array of controllers by **$user_id**
         description: [string],
         min_value: [int],
         max_value: [int],
-        measurement: [string]
+        measurement: [string],
+        alert: [true|false]
     }]
 }]
 ```
