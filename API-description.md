@@ -1,5 +1,6 @@
 1. ### getControllers/:**$user_id**
 return array of controllers by **$user_id**
+```
 [{
     mac: [string],
     desctipiton: [string],
@@ -14,3 +15,4 @@ return array of controllers by **$user_id**
         measurement: [string]
     }]
 }]
+```
