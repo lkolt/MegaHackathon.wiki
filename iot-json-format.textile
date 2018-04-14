@@ -1,6 +1,0 @@
-data : {
-"mac" : string
-"time" : int
-"sensors" : [ [id_1, type_1, value_1] ... [id_n, type_n, value_n] ]
-}
- 
