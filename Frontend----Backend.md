@@ -17,3 +17,13 @@ _Description:_ returns all known information about user's controllers and associ
     }]
 }
 ```
+
+# 2. getLogs/:$mac/:$id_port/:$n
+_Description_: returns n is a number of points participating in plotting
+```
+[{
+    time: [int],
+    value: [int],
+    status: [int]
+}]
+```
